@@ -1,0 +1,6 @@
+{
+  "name": "โชเฟอร์สายเหนือ",
+  "description": "มิวสิกวิดีโอสไลด์โชว์ภาพถ่ายความทรงจำประกอบเพลงโชเฟอร์สายเหนือ พร้อมเนื้อเพลงซิงก์จังหวะ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
